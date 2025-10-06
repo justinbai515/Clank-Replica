@@ -1,0 +1,10 @@
+monkey_idol_see, 5
+monkey_idol_hear, 5
+monkey_idol_speak, 5
+ring, 5
+ankh, 7
+urn, 10
+bannana, 15
+shield, 20
+armor, 25
+thing, 30

@@ -1,0 +1,5 @@
+master_key, 5, 2
+backpack, 5, 2
+crown_10, 10, 1
+crown_9, 9, 1
+crown_8, 8, 1
